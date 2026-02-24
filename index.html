@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal SMM Services</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0f14;
+  --card:#111826;
+  --text:#e5e7eb;
+  --muted:#9ca3af;
+  --accent:#facc15;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:Inter,system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+a{text-decoration:none;color:inherit}
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:24px;
+}
+.btn{
+  display:inline-block;
+  padding:14px 22px;
+  border-radius:999px;
+  background:linear-gradient(135deg,var(--accent),#fde047);
+  color:#000;
+  font-weight:600;
+  transition:.25s;
+}
+.btn:hover{transform:translateY(-2px);opacity:.9}
+section{margin-bottom:80px}
+h1,h2,h3{line-height:1.2}
+h2{
+  font-size:28px;
+  margin-bottom:24px;
+}
+.card{
+  background:var(--card);
+  border-radius:20px;
+  padding:20px;
+  margin-bottom:16px;
+  transition:.25s;
+}
+.card:hover{transform:translateY(-4px)}
+.grid{
+  display:grid;
+  gap:16px;
+}
+@media(min-width:768px){
+  .grid-2{grid-template-columns:1fr 1fr}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+}
+.hero{
+  min-height:90vh;
+  display:flex;
+  align-items:center;
+}
+.hero h1{
+  font-size:36px;
+  margin-bottom:16px;
+}
+.hero p{
+  color:var(--muted);
+  margin-bottom:24px;
+}
+.price{
+  color:var(--accent);
+  font-weight:600;
+}
+.footer{
+  text-align:center;
+  color:var(--muted);
+  padding:40px 20px;
+  border-top:1px solid #1f2937;
+}
+.big-cta{
+  background:linear-gradient(135deg,#111827,#020617);
+  border-radius:28px;
+  padding:40px 24px;
+  text-align:center;
+}
+.big-cta h2{margin-bottom:12px}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero container">
+  <div>
+    <h1>Telegram va Instagram uchun professional SMM xizmatlari</h1>
+    <p>Tez, ishonchli va hamyonbop narxlarda</p>
+    <a class="btn" href="https://t.me/anvarov_bexruzbek">Buyurtma berish (Telegram)</a>
+  </div>
+</section>
+
+<!-- XIZMATLAR -->
+<section class="container">
+  <h2>Xizmatlar</h2>
+  <div class="card">
+    <h3>Web sahifa tayyorlash</h3>
+    <p>SMM va shaxsiy bizneslar uchun zamonaviy web sahifalar</p>
+    <p>✔ Mobilga mos (responsive)</p>
+    <p>✔ Tez yuklanish</p>
+    <p>✔ Sotuvga yo‘naltirilgan dizayn</p>
+  </div>
+</section>
+
+<!-- TELEGRAM -->
+<section class="container">
+  <h2>Telegram SMM xizmatlari</h2>
+
+  <div class="card">
+    <h3>Telegram Stars (1 star = 300 so‘m)</h3>
+    <p>50 – <span class="price">15 000 so‘m</span></p>
+    <p>100 – <span class="price">30 000 so‘m</span></p>
+    <p>200 – <span class="price">60 000 so‘m</span></p>
+    <p>500 – <span class="price">150 000 so‘m</span></p>
+    <p>1000 – <span class="price">300 000 so‘m</span></p>
+  </div>
+
+  <div class="card">
+    <h3>Telegram Premium</h3>
+    <p>1 oy – <span class="price">45 000 so‘m</span></p>
+    <p>3 oy – <span class="price">180 000 so‘m</span></p>
+    <p>6 oy – <span class="price">230 000 so‘m</span></p>
+    <p>12 oy – <span class="price">320 000 so‘m</span></p>
+  </div>
+
+  <div class="card">
+    <h3>Rivojlantirish xizmatlari</h3>
+    <p>1000 garantli obunachi – <span class="price">30 000 so‘m</span></p>
+    <p>1000 ko‘rish – <span class="price">500 so‘m</span></p>
+    <p>1000 like – <span class="price">500 so‘m</span></p>
+    <p>1000 premium (1 oy) – <span class="price">99 000 so‘m</span></p>
+    <p>1000 garantiyasiz obunachi – <span class="price">2 000 so‘m</span></p>
+    <p>1000 story ko‘rish – <span class="price">10 000 so‘m</span></p>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="container">
+  <h2>Instagram SMM xizmatlari</h2>
+  <div class="card">
+    <p>1000 garantli obunachi – <span class="price">25 000 so‘m</span></p>
+    <p>1000 garantiyasiz obunachi – <span class="price">5 000 so‘m</span></p>
+    <p>1000 like – <span class="price">2 000 so‘m</span></p>
+    <p>1000 story ko‘rish – <span class="price">5 000 so‘m</span></p>
+    <p>1000 video ko‘rish – <span class="price">1 000 so‘m</span></p>
+  </div>
+</section>
+
+<!-- NEGA BIZ -->
+<section class="container">
+  <h2>Nega aynan biz?</h2>
+  <div class="grid grid-2">
+    <div class="card">⚡ Tez bajarish</div>
+    <div class="card">📈 Barqaror natija</div>
+    <div class="card">💰 Qulay narxlar</div>
+    <div class="card">🕐 24/7 aloqa</div>
+    <div class="card">👥 Real mijozlar uchun</div>
+  </div>
+</section>
+
+<!-- ALOQA -->
+<section class="container">
+  <h2>Aloqa</h2>
+  <a class="btn" href="https://t.me/anvarov_bexruzbek">Telegram orqali bog‘lanish</a>
+</section>
+
+<!-- FINAL CTA -->
+<section class="container">
+  <div class="big-cta">
+    <h2>Shunga o‘xshash web saytlar kerakmi?</h2>
+    <p>Bizga aloqaga chiqing!</p>
+    <p>Telegram: <b>@abduxalidov</b></p>
+    <p>Telefon: <b>+998 70 129 20 10</b></p>
+  </div>
+</section>
+
+<footer class="footer">
+© 2026 Personal SMM Services. All rights reserved.
+</footer>
+
+</body>
+</html>
